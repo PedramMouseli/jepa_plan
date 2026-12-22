@@ -1,0 +1,274 @@
+{
+  "frozen_s0": {
+    "readout_real_median_px": 24.182292936694154,
+    "readout_real_p90_px": 63.65776240274685,
+    "models": {
+      "B0": {
+        "identity": {
+          "lat_h10": 284.87188720703125,
+          "px_median": 30.22608851934102,
+          "px_p90": 73.68943720911604,
+          "lat_ratio": 1.0
+        },
+        "state_only": {
+          "lat_h10": 284.87188720703125,
+          "px_median": 30.22608851934102,
+          "px_p90": 73.68943720911604,
+          "donor_state_pull_mean": 0.2307893763403705,
+          "donor_state_pull_median": 0.16773727117640513,
+          "lat_ratio": 1.0
+        },
+        "appearance_only": {
+          "lat_h10": 284.87188720703125,
+          "px_median": 30.22608851934102,
+          "px_p90": 73.68943720911604,
+          "lat_ratio": 1.0
+        },
+        "geometry_only": {
+          "lat_h10": 301.0210266113281,
+          "px_median": 33.04590628236469,
+          "px_p90": 74.50288530871872,
+          "geom_align_new_mean": 0.4396742794028618,
+          "geom_align_n": 91,
+          "geom_dep_px_median": 38.58836938391565,
+          "lat_ratio": 1.0566891298493082
+        }
+      },
+      "B3": {
+        "identity": {
+          "lat_h10": 272.958251953125,
+          "px_median": 28.38062071418205,
+          "px_p90": 64.37313313792221,
+          "lat_ratio": 1.0
+        },
+        "state_only": {
+          "lat_h10": 340.60357666015625,
+          "px_median": 43.35651564121922,
+          "px_p90": 81.3662519508655,
+          "donor_state_pull_mean": 0.3525827888456492,
+          "donor_state_pull_median": 0.35441904271004276,
+          "lat_ratio": 1.2478229700805967
+        },
+        "appearance_only": {
+          "lat_h10": 1254.072021484375,
+          "px_median": 30.73487690167887,
+          "px_p90": 66.79239527802869,
+          "lat_ratio": 4.594372994811442
+        },
+        "geometry_only": {
+          "lat_h10": 270.76837158203125,
+          "px_median": 27.16921246243485,
+          "px_p90": 63.892212067486504,
+          "geom_align_new_mean": 0.6570627345657052,
+          "geom_align_n": 91,
+          "geom_dep_px_median": 26.6131286266349,
+          "lat_ratio": 0.9919772333115988
+        }
+      }
+    }
+  },
+  "frozen_s1": {
+    "readout_real_median_px": 24.182292936694154,
+    "readout_real_p90_px": 63.65776240274685,
+    "models": {
+      "B0": {
+        "identity": {
+          "lat_h10": 292.1969299316406,
+          "px_median": 30.915781252348737,
+          "px_p90": 75.46357887308208,
+          "lat_ratio": 1.0
+        },
+        "state_only": {
+          "lat_h10": 292.1969299316406,
+          "px_median": 30.915781252348737,
+          "px_p90": 75.46357887308208,
+          "donor_state_pull_mean": 0.22951643208262443,
+          "donor_state_pull_median": 0.16730670265925587,
+          "lat_ratio": 1.0
+        },
+        "appearance_only": {
+          "lat_h10": 292.1969299316406,
+          "px_median": 30.915781252348737,
+          "px_p90": 75.46357887308208,
+          "lat_ratio": 1.0
+        },
+        "geometry_only": {
+          "lat_h10": 308.34521484375,
+          "px_median": 30.738438223711306,
+          "px_p90": 77.1517950731992,
+          "geom_align_new_mean": 0.4492116587576862,
+          "geom_align_n": 91,
+          "geom_dep_px_median": 35.60858041583415,
+          "lat_ratio": 1.055265073852375
+        }
+      },
+      "B3": {
+        "identity": {
+          "lat_h10": 256.2581481933594,
+          "px_median": 24.34511448507891,
+          "px_p90": 62.328255635280875,
+          "lat_ratio": 1.0
+        },
+        "state_only": {
+          "lat_h10": 396.28387451171875,
+          "px_median": 70.68708541582367,
+          "px_p90": 109.30563885933395,
+          "donor_state_pull_mean": 0.7319160669191187,
+          "donor_state_pull_median": 0.7920066885213088,
+          "lat_ratio": 1.5464244836917462
+        },
+        "appearance_only": {
+          "lat_h10": 1261.6025390625,
+          "px_median": 27.281460144494208,
+          "px_p90": 58.04361842735755,
+          "lat_ratio": 4.923170435581852
+        },
+        "geometry_only": {
+          "lat_h10": 258.83441162109375,
+          "px_median": 23.739166167301235,
+          "px_p90": 60.825023948470616,
+          "geom_align_new_mean": 0.6536252052143217,
+          "geom_align_n": 91,
+          "geom_dep_px_median": 23.726533938094548,
+          "lat_ratio": 1.0100533912614964
+        }
+      }
+    }
+  },
+  "adapted_s0": {
+    "readout_real_median_px": 2.835414829173814,
+    "readout_real_p90_px": 12.950835069982903,
+    "models": {
+      "B0": {
+        "identity": {
+          "lat_h10": 23.348262786865234,
+          "px_median": 5.056542488062085,
+          "px_p90": 18.0528149336135,
+          "lat_ratio": 1.0
+        },
+        "state_only": {
+          "lat_h10": 23.348262786865234,
+          "px_median": 5.056542488062085,
+          "px_p90": 18.0528149336135,
+          "donor_state_pull_mean": 0.016562688823206686,
+          "donor_state_pull_median": 0.008940459877806374,
+          "lat_ratio": 1.0
+        },
+        "appearance_only": {
+          "lat_h10": 23.348262786865234,
+          "px_median": 5.056542488062085,
+          "px_p90": 18.0528149336135,
+          "lat_ratio": 1.0
+        },
+        "geometry_only": {
+          "lat_h10": 48.927669525146484,
+          "px_median": 5.522608051049993,
+          "px_p90": 26.4748582962242,
+          "geom_align_new_mean": 0.2833350925206936,
+          "geom_align_n": 91,
+          "geom_dep_px_median": 25.757059658762582,
+          "lat_ratio": 2.0955593129897085
+        }
+      },
+      "B3": {
+        "identity": {
+          "lat_h10": 10.922340393066406,
+          "px_median": 3.4601825999519003,
+          "px_p90": 13.082996551957155,
+          "lat_ratio": 1.0
+        },
+        "state_only": {
+          "lat_h10": 73.31656646728516,
+          "px_median": 5.15266238601278,
+          "px_p90": 32.9887561608774,
+          "donor_state_pull_mean": 0.027450070819840043,
+          "donor_state_pull_median": 0.011330545044137573,
+          "lat_ratio": 6.712532646741822
+        },
+        "appearance_only": {
+          "lat_h10": 9.867226600646973,
+          "px_median": 3.429501777453087,
+          "px_p90": 12.24305577933072,
+          "lat_ratio": 0.9033985616224497
+        },
+        "geometry_only": {
+          "lat_h10": 13.452339172363281,
+          "px_median": 3.6519504887691245,
+          "px_p90": 12.76293010015613,
+          "geom_align_new_mean": 0.8652379144679323,
+          "geom_align_n": 91,
+          "geom_dep_px_median": 5.357547710074789,
+          "lat_ratio": 1.2316352254415124
+        }
+      }
+    }
+  },
+  "adapted_s1": {
+    "readout_real_median_px": 2.806627567137824,
+    "readout_real_p90_px": 11.416418445711239,
+    "models": {
+      "B0": {
+        "identity": {
+          "lat_h10": 23.901355743408203,
+          "px_median": 4.028631907858497,
+          "px_p90": 16.011363869768253,
+          "lat_ratio": 1.0
+        },
+        "state_only": {
+          "lat_h10": 23.901355743408203,
+          "px_median": 4.028631907858497,
+          "px_p90": 16.011363869768253,
+          "donor_state_pull_mean": 0.01705520033545284,
+          "donor_state_pull_median": 0.01006502983519704,
+          "lat_ratio": 1.0
+        },
+        "appearance_only": {
+          "lat_h10": 23.901355743408203,
+          "px_median": 4.028631907858497,
+          "px_p90": 16.011363869768253,
+          "lat_ratio": 1.0
+        },
+        "geometry_only": {
+          "lat_h10": 53.14197540283203,
+          "px_median": 4.9544672017192255,
+          "px_p90": 27.82956147236945,
+          "geom_align_new_mean": 0.23877096322117272,
+          "geom_align_n": 91,
+          "geom_dep_px_median": 27.715742690406888,
+          "lat_ratio": 2.2233874920458496
+        }
+      },
+      "B3": {
+        "identity": {
+          "lat_h10": 14.327847480773926,
+          "px_median": 3.3272207011561346,
+          "px_p90": 13.083270054504668,
+          "lat_ratio": 1.0
+        },
+        "state_only": {
+          "lat_h10": 35.04869079589844,
+          "px_median": 4.389412170267623,
+          "px_p90": 18.492092645517697,
+          "donor_state_pull_mean": 0.014787515719045657,
+          "donor_state_pull_median": 0.01467873671302538,
+          "lat_ratio": 2.446193738656776
+        },
+        "appearance_only": {
+          "lat_h10": 13.579447746276855,
+          "px_median": 3.4813604272234286,
+          "px_p90": 12.700829934401158,
+          "lat_ratio": 0.9477660733406519
+        },
+        "geometry_only": {
+          "lat_h10": 12.534038543701172,
+          "px_median": 3.349967693457323,
+          "px_p90": 11.712707746039145,
+          "geom_align_new_mean": 0.9387558383328547,
+          "geom_align_n": 91,
+          "geom_dep_px_median": 4.760059545061181,
+          "lat_ratio": 0.874802621993303
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+checkpoints/
+*.pt
+*.npz
+*.npy
+*.h5
+
+!results/exp1_outcomes.npz
+runs/
+.DS_Store
